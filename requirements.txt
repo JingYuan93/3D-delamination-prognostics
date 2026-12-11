@@ -1,0 +1,6 @@
+# Python 3.8+; install the appropriate CPU/CUDA PyTorch wheel for your machine.
+# See README.md for validated environments; original NumPy labels are retained.
+numpy>=1.21,<2
+torch>=1.11,<3
+Pillow>=9,<12
+pytest>=7,<9
